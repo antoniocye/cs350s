@@ -1,0 +1,57 @@
+{
+  "peel_records.py": {
+    "source": "weighted-peeling/peel_records.py",
+    "copied_from": "paper-short/supplement/artifact/peel_records.py",
+    "sha256": "34c30f21f2849e84ad3b6e175f8eef539af651fd692c1b06ff986a459c1e67ce",
+    "changes": "none"
+  },
+  "peel_oblivious.py": {
+    "source": "weighted-peeling/peel_oblivious.py",
+    "copied_from": "paper-short/supplement/artifact/peel_oblivious.py",
+    "sha256": "538f25c6728b925674354098a81b5b4cea967d5068891e7bd67f69b09d5e936c",
+    "changes": "none"
+  },
+  "density_bound.py": {
+    "source": "weighted-peeling/density_bound.py",
+    "copied_from": "paper-short/supplement/artifact/density_bound.py",
+    "sha256": "23edbb13c19662e5906a07cab0f16cc74c0ba17800284b886585313b55b48210",
+    "changes": "none"
+  },
+  "test_peeling.py": {
+    "source": "weighted-peeling/test_peeling.py",
+    "copied_from": "paper-short/supplement/artifact/test_peeling.py",
+    "sha256": "b4f5850df0b50a0e3455b28b9618ec13cfaf087a5c654fbc728d3cb33ef0d30b",
+    "changes": "none"
+  },
+  "table_backend.py": {
+    "source": "paper-short/supplement/artifact/benchmark/messaging_bench.py",
+    "sha256": "7474e6ac7bd990bda301ad1e26dde49c678835f982bf0e1313318d1e12b596db",
+    "changes": "Extracted peel_log2_bound, one_log2_bound, decimal_bound, and one_choice_build without functional changes; imports and module docstring adapted.",
+    "source_sha256": "135cc52b980c24a4063b0c96855f031059da474ad85ef7ecdf60121e2c6eab83"
+  },
+  "horam.py": {
+    "source": "paper-short/implementation/horam.py",
+    "sha256": "0fdaaa9d3d5c3c15486a7d7856f28434cef2fdf8dd128e03ae0ab43c17f5b675",
+    "changes": "created for the hierarchy experiment"
+  },
+  "test_horam.py": {
+    "source": "paper-short/implementation/test_horam.py",
+    "sha256": "bfaa8a1abe0331b65db2e2afc1e28e2e1c0eaf451d50f3c7e71895acdb4572f2",
+    "changes": "created for the hierarchy experiment"
+  },
+  "benchmark_horam.py": {
+    "source": "paper-short/implementation/benchmark_horam.py",
+    "sha256": "4a99ff089695cdf033902d1253a126b13389bbc118b538bd4a2dd6817a64d7eb",
+    "changes": "created for the hierarchy experiment"
+  },
+  "verify_results.py": {
+    "source": "paper-short/implementation/verify_results.py",
+    "sha256": "8c18b46e015c704ea757c4ed28d9facfc1fbff951963229783ee4cffa21abed9",
+    "changes": "created for the hierarchy experiment"
+  },
+  "horam-results.json": {
+    "source": "paper-short/implementation/horam-results.json",
+    "sha256": "335735ec8895a5f921bca1ce10abd94a1a020164281a3b3ad1467a51f83bd698",
+    "changes": "Combined executed hierarchy runs; workload descriptions computed from deterministic fixtures."
+  }
+}
